@@ -8,7 +8,7 @@ export function ImpactSimulator() {
     const monthlyTickets = dailyTickets * 30;
     const technicalQueries = Math.round(monthlyTickets * 0.42);
     const avoidedEscalations = Math.round(technicalQueries * 0.78);
-    const hoursSavedEngQa = Math.round((avoidedEscalations * 35) / 60 + monthlyLaunches * 3.5);
+    const hoursSavedEngQa = Math.round((avoidedEscalations * 18) / 60 + monthlyLaunches * 0.75);
     return {
       avoidedEscalations,
       hoursSavedEngQa,
@@ -108,6 +108,10 @@ export function ImpactSimulator() {
           </p>
         </div>
       </div>
+
+      <p className="text-[11px] text-slate-500 border-t border-slate-200 pt-3">
+        Premissas conservadoras da projeção: ~42% dos tickets envolvem verificação técnica (comissão, pagamento ou webhook), 78% são resolvidos no 1º contato com economia média de 18 min por escalonamento evitado + 45 min por incidente de lançamento.
+      </p>
     </div>
   );
 }

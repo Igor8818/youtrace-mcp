@@ -28,12 +28,12 @@ export function Header({
     <>
       <div className="bg-youshop-navyDeep text-white border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
-          <div className="flex items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-youshop-lime/15 border border-youshop-lime/40 px-2.5 py-0.5 font-semibold text-youshop-lime">
+          <div className="flex items-center gap-2 min-w-0">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-youshop-lime/15 border border-youshop-lime/40 px-2.5 py-0.5 font-semibold text-youshop-lime whitespace-nowrap shrink-0">
               <span className="h-1.5 w-1.5 rounded-full bg-youshop-lime animate-pulse" />
               Protótipo Funcional
             </span>
-            <span className="text-slate-300">
+            <span className="text-slate-300 truncate">
               Desafio de Inovação · YouShop 2027 ·{' '}
               <strong className="text-white">Igor Sena Hagge</strong>
             </span>
@@ -78,18 +78,18 @@ export function Header({
                   JSON-RPC 2.0 · Diagnóstico Causal
                 </span>
               </div>
-              <p className="text-xs sm:text-sm text-slate-300 mt-0.5">
-                Correlação em tempo real entre Suporte, Checkout, Atribuição de Creators, Webhooks e QA via{' '}
+              <p className="text-xs sm:text-sm text-slate-300 mt-0.5 max-w-xl">
+                Correlação em tempo real entre Suporte, Checkout, Creators, Webhooks e QA via{' '}
                 <strong className="text-white">Model Context Protocol</strong>.
               </p>
             </div>
           </div>
 
-          <nav className="flex flex-wrap items-center gap-1.5 bg-youshop-navyDeep p-1 rounded-xl border border-white/10 self-start lg:self-auto">
+          <nav className="flex items-center gap-1 bg-youshop-navyDeep p-1 rounded-xl border border-white/10 self-start lg:self-auto shrink-0 overflow-x-auto max-w-full">
             <button
               type="button"
               onClick={() => onSelectTab('console')}
-              className={`px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 ${
+              className={`px-3 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 whitespace-nowrap shrink-0 ${
                 activeTab === 'console'
                   ? 'bg-youshop-lime text-youshop-navyDeep shadow'
                   : 'text-slate-300 hover:text-white'
@@ -101,7 +101,7 @@ export function Header({
             <button
               type="button"
               onClick={() => onSelectTab('explorer')}
-              className={`px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 ${
+              className={`px-3 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 whitespace-nowrap shrink-0 ${
                 activeTab === 'explorer'
                   ? 'bg-youshop-lime text-youshop-navyDeep shadow'
                   : 'text-slate-300 hover:text-white'
@@ -113,7 +113,7 @@ export function Header({
             <button
               type="button"
               onClick={() => onSelectTab('impact')}
-              className={`px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 ${
+              className={`px-3 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 whitespace-nowrap shrink-0 ${
                 activeTab === 'impact'
                   ? 'bg-youshop-lime text-youshop-navyDeep shadow'
                   : 'text-slate-300 hover:text-white'
