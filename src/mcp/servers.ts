@@ -310,6 +310,8 @@ export class McpHostBus {
       const symptom = (args.symptom || '').toUpperCase();
       const matched = TELEMETRY_CLUSTERS.find(
         (c) =>
+          c.incidentId.toUpperCase() === symptom ||
+          c.affectedComboType.includes(symptom) ||
           symptom.includes('PIX') ||
           symptom.includes('504') ||
           symptom.includes('COMBO') ||
