@@ -4,6 +4,9 @@ Protótipo funcional de diagnóstico causal para operações de checkout, atribu
 
 Desenvolvido por **Igor Sena Hagge** para o **Desafio de Inovação — Programa de Estágio YouShop 2027**.
 
+* **Protótipo no ar (GitHub Pages):** [igor8818.github.io/youtrace-mcp](https://igor8818.github.io/youtrace-mcp/)
+* **Pipeline de testes e deploy:** 15 testes automatizados em Vitest (`src/__tests__/`) via GitHub Actions.
+
 ---
 
 ## Visão Geral do Problema
